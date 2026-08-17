@@ -1,4 +1,4 @@
-# laputa
+# Laputa
 A chrome extension for MW support team, interact with Content Support main tools, Altas & Crimson, etc. 
 Valuable for content engineers(CEs) and enhances team productivity.
 
